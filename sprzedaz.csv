@@ -1,0 +1,11 @@
+data,nr_zamowienia,produkt,kategoria,ilosc,cena_jednostkowa,miasto,metoda_platnosci
+2026-01-03,ZAM-1001,Kubek ceramiczny,Dom,2,29.99,Kraków,Karta
+2026-01-04,ZAM-1002,Słuchawki bezprzewodowe,Elektronika,1,199.00,Warszawa,BLIK
+2026-01-05,ZAM-1003,Notes A5,Biuro,5,12.50,Gdańsk,Przelew
+2026-01-06,ZAM-1004,Lampka biurkowa,Dom,1,89.90,Poznań,Karta
+2026-01-07,ZAM-1005,Powerbank,Elektronika,2,79.00,Wrocław,BLIK
+2026-01-08,ZAM-1006,Długopis żelowy,Biuro,10,4.99,Łódź,Karta
+2026-01-09,ZAM-1007,Butelka termiczna,Akcesoria,3,44.90,Kraków,Przelew
+2026-01-10,ZAM-1008,Klawiatura bezprzewodowa,Elektronika,1,149.00,Gdańsk,Karta
+2026-01-11,ZAM-1009,Poduszka dekoracyjna,Dom,2,39.99,Warszawa,BLIK
+2026-01-12,ZAM-1010,Teczka na dokumenty,Biuro,4,18.00,Poznań,Przelew
